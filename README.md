@@ -22,6 +22,8 @@
 
 ---
 
+**Quick check** — After installation, run `python Escriba.py` and select a short test recording you own. Compare the Whisper transcript with the recording, review the Ollama output and open the exported PDF to check names, accents and page breaks. Model output needs human review.
+
 ## 📌 Table of Contents
 
 - [About the Project](#-about-the-project)
@@ -254,8 +256,8 @@ Before starting, you need to have installed:
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/RegiaJG/escriba.git
-cd escriba
+git clone https://github.com/RegiaJG/Projeto_Escriba.git
+cd Projeto_Escriba
 
 # 2. Create and activate a virtual environment (recommended)
 python -m venv .venv
@@ -279,7 +281,7 @@ ollama serve
 
 ```bash
 # With Ollama running in the background:
-python escriba.py
+python Escriba.py
 ```
 
 **Step by step:**
@@ -329,7 +331,7 @@ Custom profiles can be created, edited and deleted directly through the **⚙ Pr
 
 ```
 escriba/
-├── escriba.py                    # Main application (single file)
+├── Escriba.py                    # Main application (single file)
 ├── profiles/                     # Agent profiles (JSON)
 │   ├── reuniao.json
 │   ├── entrevista.json
